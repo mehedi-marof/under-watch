@@ -143,13 +143,38 @@ td.t .lk{display:block;margin-top:6px;font:600 12.5px "Libre Franklin",sans-seri
 .card .acts a.v:hover{background:#333;color:#fff}
 .card .acts svg{width:11px;height:11px}
 .card .novis{background:#f3f3f3;color:#777;font-size:13px;padding:40px 24px;text-align:center}
+
+.rules .mgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid #111;margin-top:12px}
+@media(max-width:800px){.rules .mgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:480px){.rules .mgrid{grid-template-columns:minmax(0,1fr)}}
+.mc{padding:14px 18px 16px 0;border-right:1px solid var(--l);margin-right:18px}
+.mc:last-child{border-right:0}
+.my{font:500 34px/1 "Bodoni Moda",Georgia,serif;margin:0}
+.mc.now .my{color:var(--a)}
+.mw{font:600 12px "Libre Franklin",sans-serif;color:#555;margin:6px 0 8px}
+.mq{font:italic 400 16px/1.45 Georgia,serif;margin:0 0 10px}
+.ml{font:600 12px "Libre Franklin",sans-serif;text-decoration:none;border-bottom:1.5px dashed #111}
+.ustrip{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;position:relative}
+.ustrip:before{content:"";position:absolute;left:0;right:0;top:7px;height:2px;background:#ccc}
+.ustrip li{position:relative;padding:26px 14px 0 0;font:400 14px/1.45 "Libre Franklin",sans-serif;color:#333}
+.ustrip li:before{content:"";position:absolute;left:0;top:0;width:12px;height:12px;border-radius:50%;background:var(--v);border:2px solid #fff;box-shadow:0 0 0 1px var(--v)}
+.ustrip li.court:before{background:#fff;box-shadow:0 0 0 2px #111}
+.ustrip li.find:before{background:var(--a);box-shadow:0 0 0 1px var(--a)}
+.ustrip .ud{display:block;font:700 12px "Libre Franklin",sans-serif;color:#666;text-transform:uppercase;letter-spacing:.03em}
+.ustrip b{display:block;font:700 16px/1.25 "Libre Franklin",sans-serif;color:#111;margin:3px 0 4px}
+@media(max-width:800px){.ustrip{grid-template-columns:minmax(0,1fr)}.ustrip:before{left:5px;right:auto;width:2px;top:0;bottom:0;height:auto}.ustrip li{padding:0 0 18px 26px}}
+.box{background:#f4f3ef;padding:22px 24px 8px!important;margin:44px auto;max-width:560px;font:400 16px/1.5 "Libre Franklin",sans-serif}
+.box .bh{font:700 18px "Libre Franklin",sans-serif;margin:0 0 10px}
+.box p{margin:0 0 14px}
+.next{font:italic 400 18px/1.5 Georgia,serif;color:#444;border-top:1px solid #111;padding-top:14px;margin-top:30px}
+footer b{color:#333}
 footer{border-top:1px solid var(--l);padding:20px 0 60px;font:12px/1.55 "Libre Franklin",sans-serif;color:var(--g)}
 </style></head><body>
 
 <header class="col">
 <p class="kick">Under Watch <span>· Part 1</span></p>
 <h1>Immigration agents are no longer staying away from America's houses of worship</h1>
-<p class="dek">For three decades, agents were told to avoid churches and mosques. Since that guidance was cancelled, they have made arrests in parking lots, sent undercover officers into sanctuaries and detained faith leaders on their way to Mass.</p>
+<p class="dek">For three decades, agents were told to avoid churches and mosques. Since that guidance was cancelled, they have made arrests in parking lots, sent undercover officers into sanctuaries and detained faith leaders on their way to Mass. The government says it does not keep count.</p>
 <p class="by">By <u>Nicole Ramos</u> and <u>Mehedi Marof</u></p>
 <p class="date">Dec. 12, 2026</p>
 </header>
@@ -158,11 +183,9 @@ footer{border-top:1px solid var(--l);padding:20px 0 60px;font:12px/1.55 "Libre F
 <p class="fc"><b>Oct. 24, 2026:</b> A parish security camera at San Antonio de Padua Catholic Church in Río Piedras, Puerto Rico, records an armed immigration agent speaking with a parishioner and the Rev. Roberto Colón Ortiz as another agent walks onto the grounds. Parishioners were waiting in line for confession. (Parish surveillance video via Religion News Service)</p></div>
 
 <article class="col">
-<p>On May 28, 2026, an undercover federal agent walked into a self-defense class in the gym of University Baptist Church in Minneapolis carrying a hidden recorder. Three months earlier, a federal judge had ordered the Department of Homeland Security to keep immigration enforcement away from that church. Agents watched the building four times anyway, twice on Sundays. When the churches asked the judge to hold the department in contempt, the government's answer was a definition: this was not immigration enforcement, it said, but an investigation of someone training people "to commit acts of violence against federal officers and employees."</p>
-<p>For about three decades, under presidents of both parties, immigration agents were told to avoid churches, mosques, temples and other places of worship. A <a class="gov" href="https://www.ice.gov/doclib/foia/policy/10029.1_EnforcementActivitiesSchoolsPlacesWorship_05.17.1993.pdf" target="_blank" rel="noopener">1993 memo</a> from the Immigration and Naturalization Service made it policy "to attempt to avoid apprehension of persons and to tightly control investigative operations" there. Memos under President George W. Bush <a class="gov" href="https://www.ice.gov/doclib/publicadvocate/pdf/10029.2-policy.pdf" target="_blank" rel="noopener">kept the rule</a> but listed terrorism investigations and public safety among the exceptions. In 2011, Immigration and Customs Enforcement <a class="gov" href="https://www.ice.gov/doclib/publicadvocate/pdf/10029.2-policy.pdf" target="_blank" rel="noopener">extended it to surveillance</a>, and in 2021 the department <a class="gov" href="https://www.dhs.gov/archive/news/2021/10/27/secretary-mayorkas-issues-new-guidance-enforcement-action-protected-areas" target="_blank" rel="noopener">widened it</a> to the area around a house of worship, down to the parking lot. It was guidance, never a law. Agents could still act with a supervisor's approval or in an emergency, and Homeland Security Investigations' own <a class="gov" href="https://www.ice.gov/doclib/foia/policy/guidelinesEnforcementActionsProtectedAreas_03.04.2022.pdf" target="_blank" rel="noopener">2022 rules</a> listed national security threats among the exceptions.</p>
-<p>The rule grew out of experience. In 1984 and 1985, immigration informants wore hidden recorders into <a class="gov" href="https://law.justia.com/cases/federal/district-courts/FSupp/752/1505/1588560" target="_blank" rel="noopener">four Arizona churches</a> that sheltered Central American refugees. After Sept. 11, the F.B.I. sent a <a class="gov" href="https://law.justia.com/cases/federal/appellate-courts/ca9/12-56867/12-56867-2019-02-28.html" target="_blank" rel="noopener">paid informant</a> posing as a convert into mosques in Orange County, Calif.; that case <a class="gov" href="https://www.supremecourt.gov/docket/docketfiles/html/public/20-828.html" target="_blank" rel="noopener">reached the Supreme Court</a> in 2022. Both times, it took years for the public to learn what had happened.</p>
-<p>On Jan. 20, 2025, the acting homeland security secretary, Benjamine Huffman, <a class="gov" href="https://www.dhs.gov/sites/default/files/2025-03/25_0120_S1_enforcement-actions-in-near-protected-areas.pdf" target="_blank" rel="noopener">cancelled the guidance</a> and told agents to use "a healthy dose of common sense." Six days later, ICE agents waited outside a church in Tucker, Ga., and arrested an asylum seeker as he walked out of Sunday service.</p>
-<p>On Jan. 31, ICE <a class="gov" href="https://www.ice.gov/doclib/foia/policy/CommonSenseEnforcementActInNearProtectedAreas.pdf" target="_blank" rel="noopener">told its own officers</a> they still had discretion to weigh where they acted and should check with agency lawyers on constitutional questions. Courts have since ordered the department to follow the old limits at congregations that sued, but not anywhere else.</p>
+<p>Parishioners were lined up for confession on the covered patio of San Antonio de Padua Catholic Church in Río Piedras, Puerto Rico, on Oct. 24 when the men came through the gate. At least one had his gun drawn. At least two wore ski masks. A parish security camera recorded five agents entering the grounds, one in a vest marked ICE. A parish worker waited for the Rev. Roberto Colón Ortiz to finish hearing a confession before telling him who was outside. Weeks later, Mass attendance is down.</p>
+<p>For three decades, immigration agents were told to stay away from scenes like this one. Since that guidance was cancelled on Jan. 20, 2025, a Howard Center review of court records, government documents, news reports and video found at least 60 cases tied to houses of worship and the people who lead them: 23 arrests at or near churches and mosques, three cases of agents staging on church grounds, 10 cases of surveillance or undercover agents, and 24 faith leaders detained elsewhere.</p>
+<p>The true number is almost certainly higher. ICE <a class="gov" href="https://www.dhs.gov/sites/default/files/2022-06/ICE%20-%20Immigration%20Enforcement%20at%20Sensitive%20Locations.pdf" target="_blank" rel="noopener">told Congress in 2022</a> that its systems do not flag houses of worship. When a federal judge this fall asked the department to list every violation of his order protecting a group of churches, ICE found two, both already reported by the churches themselves.</p>
 </article>
 
 <figure class="wide block" id="mapfig" style="margin-left:auto;margin-right:auto">
@@ -178,10 +201,28 @@ footer{border-top:1px solid var(--l);padding:20px 0 60px;font:12px/1.55 "Libre F
 </figure>
 
 <article class="col">
-<p class="sub">From the parking lot to the pews</p>
-<p>Arrests at or near churches continued through 2025 and 2026, in California, Colorado, Texas, Washington State, New Jersey, Massachusetts and Puerto Rico. Many were caught on phones held by neighbors and churchgoers.</p>
-<p>Most did not happen inside a sanctuary. They happened where worship spills outdoors: parking lots, sidewalks, church gates. In Downey, Calif., masked, armed agents arrested a man in a church parking lot, and one drew a gun on the pastor. In Chelsea, Mass., agents cut off a family's SUV as it left a Mother's Day service, broke a window and pulled the father out. In Compton, Calif., Border Patrol agents grabbed two men who were painting the outside of a church while the service went on.</p>
-<p>The department says churches were not the target. After agents arrested two men outside a church in Union City, N.J., in February, a DHS spokesperson said ICE "did not target or raid the church." ICE's own account was that agents had followed the men's car for more than a mile and stopped them in front of it. In Puerto Rico, agents walked through the gates of a parish while people waited in line for confession.</p>
+<p class="sub">The rule that’s gone</p>
+<p>Under presidents of both parties, immigration agents were told to avoid churches, mosques, temples and other places of worship. A <a class="gov" href="https://www.ice.gov/doclib/foia/policy/10029.1_EnforcementActivitiesSchoolsPlacesWorship_05.17.1993.pdf" target="_blank" rel="noopener">1993 memo</a> from the Immigration and Naturalization Service made it policy "to attempt to avoid apprehension of persons and to tightly control investigative operations" there. Memos under President George W. Bush <a class="gov" href="https://www.ice.gov/doclib/publicadvocate/pdf/10029.2-policy.pdf" target="_blank" rel="noopener">kept the rule</a> but listed terrorism investigations and public safety among the exceptions. In 2011, Immigration and Customs Enforcement <a class="gov" href="https://www.ice.gov/doclib/publicadvocate/pdf/10029.2-policy.pdf" target="_blank" rel="noopener">extended it to surveillance</a>, and in 2021 the department <a class="gov" href="https://www.dhs.gov/archive/news/2021/10/27/secretary-mayorkas-issues-new-guidance-enforcement-action-protected-areas" target="_blank" rel="noopener">widened it</a> to the area around a house of worship, down to the parking lot.</p>
+<p>It was guidance, never a law. Agents could still act with a supervisor's approval or in an emergency, and Homeland Security Investigations' own <a class="gov" href="https://www.ice.gov/doclib/foia/policy/guidelinesEnforcementActionsProtectedAreas_03.04.2022.pdf" target="_blank" rel="noopener">2022 rules</a> listed national security threats among the exceptions. The rule grew out of experience. In 1984 and 1985, immigration informants wore hidden recorders into <a class="gov" href="https://law.justia.com/cases/federal/district-courts/FSupp/752/1505/1588560" target="_blank" rel="noopener">four Arizona churches</a> that sheltered Central American refugees. After Sept. 11, the F.B.I. sent a <a class="gov" href="https://law.justia.com/cases/federal/appellate-courts/ca9/12-56867/12-56867-2019-02-28.html" target="_blank" rel="noopener">paid informant</a> posing as a convert into mosques in Orange County, Calif.; that case <a class="gov" href="https://www.supremecourt.gov/docket/docketfiles/html/public/20-828.html" target="_blank" rel="noopener">reached the Supreme Court</a> in 2022. Both times, it took years for the public to learn what had happened.</p>
+</article>
+
+<section class="wide block rules">
+<p class="ghead">How the rule changed</p>
+<div class="mgrid">
+<div class="mc"><p class="my">1993</p><p class="mw">Immigration and Naturalization Service</p><p class="mq">“…to attempt to avoid apprehension of persons and to tightly control investigative operations on the premises of schools, places of worship, funerals and other religious ceremonies.”</p><a class="ml" href="https://www.ice.gov/doclib/foia/policy/10029.1_EnforcementActivitiesSchoolsPlacesWorship_05.17.1993.pdf" target="_blank" rel="noopener">Read the memo</a></div>
+<div class="mc"><p class="my">2008</p><p class="mw">ICE, under President George W. Bush</p><p class="mq">“ICE personnel should refrain from conducting enforcement actions or investigative activities at or near sensitive community locations such as schools, places of worship…”</p><a class="ml" href="https://niwaplibrary.wcl.american.edu/wp-content/uploads/2015/IMM-Memo-SensCommLocations.pdf" target="_blank" rel="noopener">Read the memo</a></div>
+<div class="mc"><p class="my">2021</p><p class="mw">Homeland Security Secretary Alejandro Mayorkas</p><p class="mq">“We can accomplish our law enforcement mission without denying… people of faith access to their places of worship.”</p><a class="ml" href="https://www.dhs.gov/archive/news/2021/10/27/secretary-mayorkas-issues-new-guidance-enforcement-action-protected-areas" target="_blank" rel="noopener">Read the announcement</a></div>
+<div class="mc now"><p class="my">2025</p><p class="mw">Department of Homeland Security</p><p class="mq">“Going forward, law enforcement officers should continue to use that discretion along with a healthy dose of common sense.”</p><a class="ml" href="https://www.dhs.gov/sites/default/files/2025-03/25_0120_S1_enforcement-actions-in-near-protected-areas.pdf" target="_blank" rel="noopener">Read the memo</a></div>
+</div>
+<p class="note">The 2025 memo rescinded the 2021 policy outright. Sources: ICE; DHS; National Immigrant Women's Advocacy Project, American University (2008 memo). The 2021 memo has been removed from dhs.gov; the link goes to DHS's archived announcement of it.</p>
+</section>
+
+<article class="col">
+<p>On Jan. 20, 2025, the acting homeland security secretary, Benjamine Huffman, <a class="gov" href="https://www.dhs.gov/sites/default/files/2025-03/25_0120_S1_enforcement-actions-in-near-protected-areas.pdf" target="_blank" rel="noopener">cancelled the guidance</a> and told agents to use "a healthy dose of common sense." Six days later, ICE agents waited outside a church in Tucker, Ga., and arrested an asylum seeker as he walked out of Sunday service. On Jan. 31, ICE <a class="gov" href="https://www.ice.gov/doclib/foia/policy/CommonSenseEnforcementActInNearProtectedAreas.pdf" target="_blank" rel="noopener">told its own officers</a> they still had discretion to weigh where they acted and should check with agency lawyers on constitutional questions.</p>
+
+<p class="sub">At the church door</p>
+<p>Arrests at or near churches continued through 2025 and 2026, in California, Colorado, Texas, Washington State, New Jersey, Massachusetts and Puerto Rico. Most did not happen inside a sanctuary. They happened where worship spills outdoors: parking lots, sidewalks, church gates. In Downey, Calif., masked, armed agents arrested a man in a church parking lot, and one drew a gun on the pastor. In Chelsea, Mass., agents cut off a family's SUV as it left a Mother's Day service, broke a window and pulled the father out. In Compton, Calif., Border Patrol agents grabbed two men who were painting the outside of a church while the service went on.</p>
+<p>The department's position is that a church is no shelter for anyone it wants to arrest. "Criminals will no longer be able to hide in America's schools and churches to avoid arrest," a DHS spokesperson said when the guidance was dropped. In court, the Justice Department has argued the new policy serves a "compelling interest in the uniform enforcement of the Nation's immigration laws." After agents arrested two men outside a church in Union City, N.J., in February, DHS said ICE "did not target or raid the church" and blamed news coverage for "a more than 1,300% increase in assaults" on its officers. ICE's own account was that agents had followed the men's car for more than a mile and stopped them in front of the church.</p>
 </article>
 
 <section class="wide block">
@@ -190,14 +231,33 @@ footer{border-top:1px solid var(--l);padding:20px 0 60px;font:12px/1.55 "Libre F
 </section>
 
 <article class="col">
-<p>In Minnesota, agents from Homeland Security Investigations also began gathering intelligence. Undercover agents attended meetings at First Universalist, Prince of Peace Lutheran and St. John the Evangelist Episcopal, recorded who came and ran the license plates outside. Nine agents followed a man to Hennepin Avenue United Methodist and photographed the building. In Ann Arbor, Mich., an agent sitting in Zion Lutheran's sanctuary wrote up churchgoers who had nothing to do with the group under investigation.</p>
+<p class="sub">Inside the sanctuary</p>
+<p>In Minnesota, agents from Homeland Security Investigations went further. On May 28, 2026, an undercover agent walked into a self-defense class in the gym of University Baptist Church in Minneapolis carrying a hidden recorder. Three months earlier, a federal judge had ordered the department to keep immigration enforcement away from that church. Agents watched the building four times anyway, twice on Sundays. The surveillance surfaced in filings in the federal case against 15 anti-ICE protesters known as the Minnesota 15.</p>
+<p>When the churches asked the judge to hold the department in contempt, the government's answer was a definition: this was not immigration enforcement, it said, but an investigation of someone training people "to commit acts of violence against federal officers and employees."</p>
+</article>
+
+<section class="wide block ubc">
+<p class="ghead">What happened at University Baptist Church</p>
+<p class="gdek">Minneapolis, 2026. From court filings in New England Synod v. DHS and the federal case against the Minnesota 15.</p>
+<ol class="ustrip">
+<li class="court"><span class="ud">Feb. 13</span><b>Judge's order</b>A federal judge in Massachusetts bars immigration enforcement at the plaintiff churches, including University Baptist.</li>
+<li><span class="ud">Sun., Apr. 12</span><b>Agents outside</b>Agents spend hours outside, photographing cars in the lot and running license plates.</li>
+<li><span class="ud">Sun., Apr. 19</span><b>Agents outside again</b>A second Sunday of photographing vehicles and running plates.</li>
+<li><span class="ud">May 28</span><b>Agent inside</b>An undercover agent attends a self-defense class in the church gym, wearing a hidden recorder.</li>
+<li><span class="ud">June 11</span><b>Fourth visit</b>Agents watch the church a fourth time.</li>
+<li class="find"><span class="ud">Aug. 24</span><b>Judge's finding</b>After the filings surface, the judge agrees the undercover monitoring violated his order.</li>
+</ol>
+</section>
+
+<article class="col">
+<p>University Baptist was not alone. Undercover agents attended meetings at First Universalist, Prince of Peace Lutheran and St. John the Evangelist Episcopal, recorded who came and ran the license plates outside. Nine agents followed a man to Hennepin Avenue United Methodist and photographed the building. Weeks before agents showed up there and at University Baptist, an X account, @NizNellie3, had called both churches anti-ICE "staging grounds." In Ann Arbor, Mich., an agent sitting in Zion Lutheran's sanctuary wrote up churchgoers who had nothing to do with the group under investigation.</p>
 </article>
 
 <section class="wide block"><div class="pair"><img src="img/ubc.jpg" alt="Sign outside University Baptist Church reading Federal agents not permitted on premises"><img src="img/zion.jpg" alt="Zion Lutheran Church in Ann Arbor"></div>
 <p class="fc"><b>Left:</b> A sign outside University Baptist Church in Minneapolis. A court order covered the church, yet agents photographed cars in its lot on two Sundays and an undercover agent wore a recorder into a class in its gym. (MPR News) <b>Right:</b> Zion Lutheran Church in Ann Arbor, Mich., where an agent sitting in the sanctuary wrote up churchgoers. (Katherine Dailey, Michigan Advance)</p></section>
 
 <article class="col">
-<p>The department has not called any church a threat. It labels the people inside. When a judge asked it to list every violation of his order, ICE found two, both already reported by the churches. Its deportation office said it had 296,783 encounter records and no time to review them. ICE <a class="gov" href="https://www.dhs.gov/sites/default/files/2022-06/ICE%20-%20Immigration%20Enforcement%20at%20Sensitive%20Locations.pdf" target="_blank" rel="noopener">told Congress in 2022</a> that its systems do not flag houses of worship at all. The only counts come from outsiders.</p>
+<p>The department has not called any church a threat. It labels the people inside. Asked by the judge to check its records, ICE's deportation office said it had 296,783 encounter records and no time to review them. The only counts come from outsiders.</p>
 </article>
 
 <section class="wide block tl">
@@ -208,6 +268,10 @@ footer{border-top:1px solid var(--l);padding:20px 0 60px;font:12px/1.55 "Libre F
 </section>
 
 <article class="col">
+<p class="sub">Empty pews</p>
+<p>The cost shows up in empty seats. A federal judge in Maryland found that attendance had already fallen at a Baptist fellowship and a Sikh temple that sued, and that congregants cited the new policy as the reason. A Queens gurdwara saw attendance drop about 10%. A Minneapolis imam says a quarter of his Friday congregation stopped coming during the federal surge. In Hopkins, Minn., the pastor of St. Gabriel's said parishioners grew afraid to come to Mass after agents waited outside the church and the parish's maintenance worker was deported.</p>
+<p>Some congregations now keep their own watch. At South Metro Islamic Center in Rosemount, Minn., volunteers have stood outside during Friday prayer to look for immigration agents. In Minneapolis, a neighbor who is not Muslim kept watch outside Dar Al-Hijrah mosque every Friday.</p>
+
 <p class="sub">Beyond the building</p>
 <p>In Detroit, ICE detained a father outside Masjid Al-Furqan as he arrived for pre-dawn prayer. In Albany, N.Y., agents took an Afghan father and son near Masjid As-Salam after morning prayer. More than 10 agents stopped the president of Wisconsin's largest mosque after he left home; the department said he was "suspected of funding terror organizations." In Dallas, seven unmarked vehicles boxed in a Muslim American Society leader after school drop-off. A Miami imam says the F.B.I. spent two decades pressing him to inform on his congregation before ICE detained him.</p>
 </article>
@@ -216,7 +280,21 @@ footer{border-top:1px solid var(--l);padding:20px 0 60px;font:12px/1.55 "Libre F
 <p class="fc"><b>From left:</b> Supporters fill the Islamic Society of Milwaukee after ICE detained its president, Salah Sarsour (Angela Major, WPR, via Wisconsin Watch); Abdelouahid Aouchiche, right, detained outside a Detroit mosque before dawn prayer, with his family (courtesy of Lorenda Lewis, via WDET); Imam El Hadji Hady Thioub at the Bronx mosque he co-founded (courtesy of Imam Omar Niass, via RNS).</p></section>
 
 <article class="col">
-<p>Faith leaders have been taken far from their pulpits too: a Satmar rabbi at immigration court in Manhattan, a Pentecostal pastor pulled from his car in Vermont, a nun walking to Mass in McAllen, Texas, pastors at airports in Houston and McAllen. An imam from Eritrea died in ICE custody in Pennsylvania. Newsweek has counted at least 65 faith leaders detained since January 2025. Not every report holds up: a viral claim that ICE raided a New Jersey gurdwara was called an A.I. fabrication by local police, so we left it off.</p>
+<p>Faith leaders have been taken far from their pulpits too: a Satmar rabbi at immigration court in Manhattan, a Pentecostal pastor pulled from his car in Vermont, a nun walking to Mass in McAllen, Texas, pastors at airports in Houston and McAllen. An imam from Eritrea died in ICE custody in Pennsylvania. Newsweek has counted at least 65 faith leaders detained since January 2025.</p>
+</article>
+
+<aside class="col box">
+<p class="bh">Who is still protected</p>
+<p><b>Maryland:</b> In February 2025, a federal judge ordered DHS to follow the old limits at the houses of worship of the Quakers, Baptists and a Sikh temple that sued. An appeals court upheld the order in August 2026. Agents can still make arrests there with a warrant.</p>
+<p><b>Massachusetts:</b> In February 2026, a federal judge barred enforcement at the plaintiff churches, including University Baptist in Minneapolis.</p>
+<p><b>Washington, D.C.:</b> A judge turned down 27 faith groups in April 2025. In October 2026, an appeals court revived their challenge.</p>
+<p><b>Everywhere else:</b> No limit applies under current DHS policy.</p>
+</aside>
+
+<article class="col">
+<p class="sub">What the department has not said</p>
+<p>The Department of Homeland Security has not publicly said how often its agents have entered or watched a house of worship since January 2025, who approved the operations in Minnesota, or whether they continue. Homeland Security Investigations told the court in Massachusetts that alerting its own field offices before acting at a church was "not standard policy."</p>
+<p class="next">Part 2 of Under Watch looks at the records the department built on people who opposed ICE in Minnesota.</p>
 </article>
 
 <section class="wide block" style="margin-bottom:60px">
@@ -226,7 +304,7 @@ footer{border-top:1px solid var(--l);padding:20px 0 60px;font:12px/1.55 "Libre F
 <button class="more" id="more"></button>
 </section>
 
-<footer class="col">Cases come from court filings, government documents, news reports and video. University Baptist's four surveillance visits and First Universalist's two are counted once each. Images are from the original posts and reports, credited on each.</footer>
+<footer class="col"><b>How we counted.</b> Cases come from court filings, government documents, news reports and video, each linked in the table. A case is an arrest, stop, staging, surveillance operation or detention tied to a house of worship or a faith leader since Jan. 20, 2025. University Baptist's four surveillance visits and First Universalist's two are counted once each. Hollow circles mark cases resting on a single account we have not verified. We excluded a reported ICE raid on a New Jersey gurdwara that local police called an A.I. fabrication. Images are from the original posts and reports, credited on each.</footer>
 
 <div class="ov" id="ov" role="dialog" aria-modal="true" aria-label="Case details"><div class="card" id="card"></div></div>
 
