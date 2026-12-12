@@ -144,7 +144,7 @@ td.t .lk{display:block;margin-top:6px;font:600 12.5px "Libre Franklin",sans-seri
 .card .acts svg{width:11px;height:11px}
 .card .novis{background:#f3f3f3;color:#777;font-size:13px;padding:40px 24px;text-align:center}
 
-.rules .mgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid #111;margin-top:12px}
+.rules .mgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:12px}
 @media(max-width:800px){.rules .mgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 @media(max-width:480px){.rules .mgrid{grid-template-columns:minmax(0,1fr)}}
 .mc{padding:14px 18px 16px 0;border-right:1px solid var(--l);margin-right:18px}
@@ -238,7 +238,6 @@ footer{border-top:1px solid var(--l);padding:20px 0 60px;font:12px/1.55 "Libre F
 
 <section class="wide block ubc">
 <p class="ghead">What happened at University Baptist Church</p>
-<p class="gdek">Minneapolis, 2026. From court filings in New England Synod v. DHS and the federal case against the Minnesota 15.</p>
 <ol class="ustrip">
 <li class="court"><span class="ud">Feb. 13</span><b>Judge's order</b>A federal judge in Massachusetts bars immigration enforcement at the plaintiff churches, including University Baptist.</li>
 <li><span class="ud">Sun., Apr. 12</span><b>Agents outside</b>Agents spend hours outside, photographing cars in the lot and running license plates.</li>
@@ -247,6 +246,7 @@ footer{border-top:1px solid var(--l);padding:20px 0 60px;font:12px/1.55 "Libre F
 <li><span class="ud">June 11</span><b>Fourth visit</b>Agents watch the church a fourth time.</li>
 <li class="find"><span class="ud">Aug. 24</span><b>Judge's finding</b>After the filings surface, the judge agrees the undercover monitoring violated his order.</li>
 </ol>
+<p class="note">Minneapolis, 2026. Sources: Court filings in New England Synod v. DHS and the federal case against the Minnesota 15.</p>
 </section>
 
 <article class="col">
@@ -369,7 +369,7 @@ function draw(){
  map.innerHTML=`<path class="land" d="${G.nat}"/><path class="bord" d="${G.border}"/><rect class="box" x="${G.msp[0]-14}" y="${G.msp[1]-14}" width="28" height="28"/>`+nat.map(e=>vis(e)?dot(e,e.x,e.y,6):'').join('')+ann();
  msp.innerHTML=G.metro.map(c=>`<path class="cty" d="${c.d}"/>`).join('')+`<text class="lab" x="${G.cities[0].x-70}" y="${G.cities[0].y-80}">Minneapolis</text><text class="lab" x="${G.cities[1].x-40}" y="${G.cities[1].y-50}">St. Paul</text>`+met.map(e=>vis(e)?dot(e,e.mx,e.my,13):'').join('');
  const v=G.inc.filter(vis),nv=v.filter(e=>e.g.length||e.v).length;
- document.getElementById('fdek').textContent=`${v.length} cases since Jan. 20, 2025`;
+ document.getElementById('fdek').textContent=`At least ${v.length} cases we could document since Jan. 20, 2025. There are likely more.`;
  const rows=[...v].sort((a,b)=>a.d<b.d?-1:1),show=all?rows:rows.slice(0,12);
  document.getElementById('cdek').textContent=`${rows.length} cases since Jan. 20, 2025. ICE says its systems do not track enforcement at houses of worship; these come from court records, news reports and video.`;
  document.getElementById('rows').innerHTML=show.map(e=>`<tr tabindex="0" data-i="${e.i}"><td class="th">${thumb(e)}</td><td class="d"><span class="k"><i style="background:${K[e.k][1]}"></i>${esc(e.dl)}</span></td><td class="p"><b>${esc(e.p)}</b><span>${esc(e.c)} · ${esc(e.f)}</span></td><td class="t">${esc(e.t)}<span class="lk">${e.v?'▶ Video · ':''}${esc(e.sl)}</span></td></tr>`).join('');
