@@ -166,8 +166,10 @@ footer{border-top:1px solid var(--l);padding:20px 0 60px;font:12px/1.55 "Libre F
 </article>
 
 <section class="wide block tl">
+<p class="ghead">Cases began within a week of the policy change and have continued since</p>
+<div class="legend tlkey" style="margin:6px 0 2px"><span class="h" style="color:#333"><i style="background:var(--a);border:0"></i>Arrest at or near a house of worship</span><span class="h" style="color:#333"><i style="background:var(--s);border:0"></i>Agents staging on church grounds</span><span class="h" style="color:#333"><i style="background:var(--v);border:0"></i>Surveillance or undercover agents</span><span class="h" style="color:#333"><i style="background:var(--c);border:0"></i>Faith leader detained elsewhere</span></div>
 <svg id="tl" role="img" aria-label="Timeline of policy changes and cases by month"></svg>
-<p class="note">Each circle is one documented case, by month. Cases with no reported date are not shown. Sources: DHS memos; court records in Philadelphia Yearly Meeting v. DHS, Mennonite Church USA v. DHS and New England Synod v. DHS.<br><b style="font-weight:600;color:#333">Chart by Mehedi Marof / Howard Center for Investigative Journalism</b></p>
+<p class="note">Each circle is one documented case, by month. The chart reflects cases reported publicly, not all enforcement; ICE does not track actions at houses of worship. Cases with no reported date are not shown. Sources: DHS memos; court records in Philadelphia Yearly Meeting v. DHS, Mennonite Church USA v. DHS and New England Synod v. DHS.<br><b style="font-weight:600;color:#333">Chart by Mehedi Marof / Howard Center for Investigative Journalism</b></p>
 </section>
 
 <article class="col">
@@ -266,7 +268,7 @@ camEl.addEventListener('keydown',ev=>{const f=ev.target.closest('figure');if(f&&
  const ord=['arrest','stage','watch','clergy'];
  ok.sort((a,b)=>ord.indexOf(a.k)-ord.indexOf(b.k));
  ok.forEach(e=>{const t=new Date(e.d+'T12:00:00'),mi=(t.getFullYear()-2025)*12+t.getMonth();if(mi<0||mi>=months)return;cnt[mi]=(cnt[mi]||0)+1;dots+=`<circle class="tdot" data-i="${e.i}" cx="${mx(mi)}" cy="${base-(cnt[mi]-.5)*st}" r="${r}" fill="${K[e.k][1]}"><title>${esc(e.p+', '+e.c+', '+e.dl)}</title></circle>`});
- const EV=[['2025-01-20','Jan. 2025','DHS cancels limits on',' enforcement at houses of worship',0],['2025-02-24','Feb. 2025','Maryland judge shields',' Quaker, Baptist and Sikh plaintiffs',1],['2025-12-01','Dec. 2025','Federal surge in',' the Twin Cities begins',0],['2026-02-13','Feb. 2026','Massachusetts judge bars',' enforcement at plaintiff churches',1],['2026-08-14','Aug. 2026','Filings reveal undercover',' agents in Minnesota churches',0],['2026-10-20','Oct. 2026','Appeals court revives',' faith groups\' suit',1]];
+ const EV=[['2025-01-20','Jan. 2025','DHS cancels limits on',' enforcement at houses of worship',0],['2025-02-24','Feb. 2025','Maryland judge shields',' Quaker, Baptist and Sikh plaintiffs',1],['2025-12-01','Dec. 2025','Federal surge in',' the Twin Cities begins',0],['2026-02-13','Feb. 2026','Massachusetts judge bars',' enforcement at plaintiff churches',1],['2026-08-14','Aug. 2026','Filings reveal April–June',' surveillance of Minnesota churches',0],['2026-10-20','Oct. 2026','Appeals court revives',' faith groups\' suit',1]];
  let ev='';EV.forEach(([d,lab,a,b,row])=>{const X=x(d),y=row?62:12,e=false,tx=e?X-5:X+5,an=e?'end':'start';ev+=`<line x1="${X}" x2="${X}" y1="${y-8}" y2="${base}" stroke="#999" stroke-width=".7"/><text class="evd" text-anchor="${an}" x="${tx}" y="${y}">${lab}</text><text class="ev" text-anchor="${an}" x="${tx}" y="${y+14}">${esc(a)}</text><text class="ev" text-anchor="${an}" x="${tx}" y="${y+28}">${esc(b.trim())}</text>`});
  let ax=`<line x1="${L}" x2="${R}" y1="${base+.5}" y2="${base+.5}" stroke="#111"/>`;
  for(let i=0;i<months;i++){const mn=['J','F','M','A','M','J','J','A','S','O','N','D'][i%12];ax+=`<text class="ax" x="${mx(i)}" y="${base+16}" text-anchor="middle">${mn}</text>`;}
